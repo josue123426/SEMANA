@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\bin\Debug\SEMANA5.exe.config
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\bin\Debug\SEMANA5.exe
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\bin\Debug\SEMANA5.pdb
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\obj\Debug\SEMANA5.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\obj\Debug\SEMANA5.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\obj\Debug\SEMANA5.exe
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\obj\Debug\SEMANA5.pdb
+C:\Users\User\Desktop\JOSUE\unive\SEMANA5\SEMANA5\obj\Debug\SEMANA5.exe.config
